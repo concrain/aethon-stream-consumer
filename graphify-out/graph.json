@@ -1,0 +1,3386 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "conftest.py",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "id": "tests_conftest_py",
+      "community": 10,
+      "norm_label": "conftest.py"
+    },
+    {
+      "label": "config()",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L9",
+      "id": "tests_conftest_config",
+      "community": 10,
+      "norm_label": "config()"
+    },
+    {
+      "label": "Shared fixtures for aethon-stream-consumer tests.",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "id": "tests_conftest_rationale_1",
+      "community": 10,
+      "norm_label": "shared fixtures for aethon-stream-consumer tests."
+    },
+    {
+      "label": "A minimal valid ConsumerConfig for testing.",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L10",
+      "id": "tests_conftest_rationale_10",
+      "community": 10,
+      "norm_label": "a minimal valid consumerconfig for testing."
+    },
+    {
+      "label": "test_reclaim.py",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L1",
+      "id": "tests_test_reclaim_py",
+      "community": 3,
+      "norm_label": "test_reclaim.py"
+    },
+    {
+      "label": "mock_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L13",
+      "id": "tests_test_reclaim_mock_redis",
+      "community": 3,
+      "norm_label": "mock_redis()"
+    },
+    {
+      "label": "config()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L18",
+      "id": "tests_test_reclaim_config",
+      "community": 3,
+      "norm_label": "config()"
+    },
+    {
+      "label": "test_reclaims_entries()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L28",
+      "id": "tests_test_reclaim_test_reclaims_entries",
+      "community": 3,
+      "norm_label": "test_reclaims_entries()"
+    },
+    {
+      "label": "test_empty_pel()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L46",
+      "id": "tests_test_reclaim_test_empty_pel",
+      "community": 3,
+      "norm_label": "test_empty_pel()"
+    },
+    {
+      "label": "test_per_stream_error_isolation()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L52",
+      "id": "tests_test_reclaim_test_per_stream_error_isolation",
+      "community": 3,
+      "norm_label": "test_per_stream_error_isolation()"
+    },
+    {
+      "label": "test_xautoclaim_called_with_correct_args()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L64",
+      "id": "tests_test_reclaim_test_xautoclaim_called_with_correct_args",
+      "community": 3,
+      "norm_label": "test_xautoclaim_called_with_correct_args()"
+    },
+    {
+      "label": "test_str_entry_ids()",
+      "file_type": "code",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L80",
+      "id": "tests_test_reclaim_test_str_entry_ids",
+      "community": 3,
+      "norm_label": "test_str_entry_ids()"
+    },
+    {
+      "label": "Tests for pel_reclaim \u2014 XAUTOCLAIM mock, per-stream error isolation.",
+      "file_type": "rationale",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L1",
+      "id": "tests_test_reclaim_rationale_1",
+      "community": 3,
+      "norm_label": "tests for pel_reclaim \u2014 xautoclaim mock, per-stream error isolation."
+    },
+    {
+      "label": "Entries from XAUTOCLAIM are returned as StreamEntry objects.",
+      "file_type": "rationale",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L29",
+      "id": "tests_test_reclaim_rationale_29",
+      "community": 3,
+      "norm_label": "entries from xautoclaim are returned as streamentry objects."
+    },
+    {
+      "label": "If stream:a fails, stream:b is still processed.",
+      "file_type": "rationale",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L53",
+      "id": "tests_test_reclaim_rationale_53",
+      "community": 3,
+      "norm_label": "if stream:a fails, stream:b is still processed."
+    },
+    {
+      "label": "Entry IDs that are already str (decode_responses=True) are handled.",
+      "file_type": "rationale",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L81",
+      "id": "tests_test_reclaim_rationale_81",
+      "community": 3,
+      "norm_label": "entry ids that are already str (decode_responses=true) are handled."
+    },
+    {
+      "label": "test_decode.py",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L1",
+      "id": "tests_test_decode_py",
+      "community": 6,
+      "norm_label": "test_decode.py"
+    },
+    {
+      "label": "test_bytes_keys_and_values()",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L8",
+      "id": "tests_test_decode_test_bytes_keys_and_values",
+      "community": 6,
+      "norm_label": "test_bytes_keys_and_values()"
+    },
+    {
+      "label": "test_str_keys_and_values()",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L14",
+      "id": "tests_test_decode_test_str_keys_and_values",
+      "community": 6,
+      "norm_label": "test_str_keys_and_values()"
+    },
+    {
+      "label": "test_mixed_bytes_and_str()",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L20",
+      "id": "tests_test_decode_test_mixed_bytes_and_str",
+      "community": 6,
+      "norm_label": "test_mixed_bytes_and_str()"
+    },
+    {
+      "label": "test_empty_dict()",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L26",
+      "id": "tests_test_decode_test_empty_dict",
+      "community": 6,
+      "norm_label": "test_empty_dict()"
+    },
+    {
+      "label": "test_returns_new_dict()",
+      "file_type": "code",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L31",
+      "id": "tests_test_decode_test_returns_new_dict",
+      "community": 6,
+      "norm_label": "test_returns_new_dict()"
+    },
+    {
+      "label": "Tests for decode_entry \u2014 bytes/str input, mixed dicts, empty.",
+      "file_type": "rationale",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L1",
+      "id": "tests_test_decode_rationale_1",
+      "community": 6,
+      "norm_label": "tests for decode_entry \u2014 bytes/str input, mixed dicts, empty."
+    },
+    {
+      "label": "test_roundtrip.py",
+      "file_type": "code",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L1",
+      "id": "tests_test_roundtrip_py",
+      "community": 8,
+      "norm_label": "test_roundtrip.py"
+    },
+    {
+      "label": "_skip_without_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L14",
+      "id": "tests_test_roundtrip_skip_without_redis",
+      "community": 8,
+      "norm_label": "_skip_without_redis()"
+    },
+    {
+      "label": "test_produce_consume_roundtrip()",
+      "file_type": "code",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L18",
+      "id": "tests_test_roundtrip_test_produce_consume_roundtrip",
+      "community": 8,
+      "norm_label": "test_produce_consume_roundtrip()"
+    },
+    {
+      "label": "test_cold_start_bootstrap()",
+      "file_type": "code",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L22",
+      "id": "tests_test_roundtrip_test_cold_start_bootstrap",
+      "community": 8,
+      "norm_label": "test_cold_start_bootstrap()"
+    },
+    {
+      "label": "Integration test \u2014 requires a live Redis instance.  Run with: pytest tests/test_",
+      "file_type": "rationale",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L1",
+      "id": "tests_test_roundtrip_rationale_1",
+      "community": 8,
+      "norm_label": "integration test \u2014 requires a live redis instance.  run with: pytest tests/test_"
+    },
+    {
+      "label": "XADD \u2192 XREADGROUP \u2192 ACK roundtrip with a real Redis instance.",
+      "file_type": "rationale",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L19",
+      "id": "tests_test_roundtrip_rationale_19",
+      "community": 8,
+      "norm_label": "xadd \u2192 xreadgroup \u2192 ack roundtrip with a real redis instance."
+    },
+    {
+      "label": "Consumer group creation on a fresh stream.",
+      "file_type": "rationale",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L23",
+      "id": "tests_test_roundtrip_rationale_23",
+      "community": 8,
+      "norm_label": "consumer group creation on a fresh stream."
+    },
+    {
+      "label": "test_config.py",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L1",
+      "id": "tests_test_config_py",
+      "community": 1,
+      "norm_label": "test_config.py"
+    },
+    {
+      "label": "TestConstruction",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L10",
+      "id": "tests_test_config_testconstruction",
+      "community": 1,
+      "norm_label": "testconstruction"
+    },
+    {
+      "label": ".test_defaults()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L11",
+      "id": "tests_test_config_testconstruction_test_defaults",
+      "community": 1,
+      "norm_label": ".test_defaults()"
+    },
+    {
+      "label": ".test_custom_values()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L24",
+      "id": "tests_test_config_testconstruction_test_custom_values",
+      "community": 1,
+      "norm_label": ".test_custom_values()"
+    },
+    {
+      "label": ".test_frozen()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L41",
+      "id": "tests_test_config_testconstruction_test_frozen",
+      "community": 1,
+      "norm_label": ".test_frozen()"
+    },
+    {
+      "label": "TestValidation",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L49",
+      "id": "tests_test_config_testvalidation",
+      "community": 1,
+      "norm_label": "testvalidation"
+    },
+    {
+      "label": ".test_empty_group_name()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L50",
+      "id": "tests_test_config_testvalidation_test_empty_group_name",
+      "community": 1,
+      "norm_label": ".test_empty_group_name()"
+    },
+    {
+      "label": ".test_empty_consumer_name()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L54",
+      "id": "tests_test_config_testvalidation_test_empty_consumer_name",
+      "community": 1,
+      "norm_label": ".test_empty_consumer_name()"
+    },
+    {
+      "label": ".test_empty_streams()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L58",
+      "id": "tests_test_config_testvalidation_test_empty_streams",
+      "community": 1,
+      "norm_label": ".test_empty_streams()"
+    },
+    {
+      "label": ".test_negative_block_ms()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L62",
+      "id": "tests_test_config_testvalidation_test_negative_block_ms",
+      "community": 1,
+      "norm_label": ".test_negative_block_ms()"
+    },
+    {
+      "label": ".test_zero_count()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L66",
+      "id": "tests_test_config_testvalidation_test_zero_count",
+      "community": 1,
+      "norm_label": ".test_zero_count()"
+    },
+    {
+      "label": ".test_zero_reclaim_interval()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L70",
+      "id": "tests_test_config_testvalidation_test_zero_reclaim_interval",
+      "community": 1,
+      "norm_label": ".test_zero_reclaim_interval()"
+    },
+    {
+      "label": ".test_negative_reclaim_min_idle()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L76",
+      "id": "tests_test_config_testvalidation_test_negative_reclaim_min_idle",
+      "community": 1,
+      "norm_label": ".test_negative_reclaim_min_idle()"
+    },
+    {
+      "label": ".test_zero_reclaim_count()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L82",
+      "id": "tests_test_config_testvalidation_test_zero_reclaim_count",
+      "community": 1,
+      "norm_label": ".test_zero_reclaim_count()"
+    },
+    {
+      "label": "TestFromEnv",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L89",
+      "id": "tests_test_config_testfromenv",
+      "community": 1,
+      "norm_label": "testfromenv"
+    },
+    {
+      "label": ".test_required_vars()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L90",
+      "id": "tests_test_config_testfromenv_test_required_vars",
+      "community": 1,
+      "norm_label": ".test_required_vars()"
+    },
+    {
+      "label": ".test_optional_overrides()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L99",
+      "id": "tests_test_config_testfromenv_test_optional_overrides",
+      "community": 1,
+      "norm_label": ".test_optional_overrides()"
+    },
+    {
+      "label": ".test_missing_group()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L115",
+      "id": "tests_test_config_testfromenv_test_missing_group",
+      "community": 1,
+      "norm_label": ".test_missing_group()"
+    },
+    {
+      "label": ".test_missing_name()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L122",
+      "id": "tests_test_config_testfromenv_test_missing_name",
+      "community": 1,
+      "norm_label": ".test_missing_name()"
+    },
+    {
+      "label": ".test_missing_streams()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L129",
+      "id": "tests_test_config_testfromenv_test_missing_streams",
+      "community": 1,
+      "norm_label": ".test_missing_streams()"
+    },
+    {
+      "label": ".test_whitespace_streams()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L136",
+      "id": "tests_test_config_testfromenv_test_whitespace_streams",
+      "community": 1,
+      "norm_label": ".test_whitespace_streams()"
+    },
+    {
+      "label": ".test_empty_streams_after_strip()",
+      "file_type": "code",
+      "source_file": "tests/test_config.py",
+      "source_location": "L143",
+      "id": "tests_test_config_testfromenv_test_empty_streams_after_strip",
+      "community": 1,
+      "norm_label": ".test_empty_streams_after_strip()"
+    },
+    {
+      "label": "Tests for ConsumerConfig construction, defaults, from_env, and validation.",
+      "file_type": "rationale",
+      "source_file": "tests/test_config.py",
+      "source_location": "L1",
+      "id": "tests_test_config_rationale_1",
+      "community": 1,
+      "norm_label": "tests for consumerconfig construction, defaults, from_env, and validation."
+    },
+    {
+      "label": "test_bootstrap.py",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L1",
+      "id": "tests_test_bootstrap_py",
+      "community": 4,
+      "norm_label": "test_bootstrap.py"
+    },
+    {
+      "label": "mock_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L13",
+      "id": "tests_test_bootstrap_mock_redis",
+      "community": 4,
+      "norm_label": "mock_redis()"
+    },
+    {
+      "label": "config()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L18",
+      "id": "tests_test_bootstrap_config",
+      "community": 4,
+      "norm_label": "config()"
+    },
+    {
+      "label": "test_creates_groups_for_all_streams()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L26",
+      "id": "tests_test_bootstrap_test_creates_groups_for_all_streams",
+      "community": 4,
+      "norm_label": "test_creates_groups_for_all_streams()"
+    },
+    {
+      "label": "test_busygroup_swallowed()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L46",
+      "id": "tests_test_bootstrap_test_busygroup_swallowed",
+      "community": 4,
+      "norm_label": "test_busygroup_swallowed()"
+    },
+    {
+      "label": "test_other_errors_propagate()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L54",
+      "id": "tests_test_bootstrap_test_other_errors_propagate",
+      "community": 4,
+      "norm_label": "test_other_errors_propagate()"
+    },
+    {
+      "label": "test_busygroup_on_some_streams()",
+      "file_type": "code",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L60",
+      "id": "tests_test_bootstrap_test_busygroup_on_some_streams",
+      "community": 4,
+      "norm_label": "test_busygroup_on_some_streams()"
+    },
+    {
+      "label": "Tests for bootstrap_groups \u2014 group creation and BUSYGROUP handling.",
+      "file_type": "rationale",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L1",
+      "id": "tests_test_bootstrap_rationale_1",
+      "community": 4,
+      "norm_label": "tests for bootstrap_groups \u2014 group creation and busygroup handling."
+    },
+    {
+      "label": "BUSYGROUP error is swallowed \u2014 group already exists.",
+      "file_type": "rationale",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L47",
+      "id": "tests_test_bootstrap_rationale_47",
+      "community": 4,
+      "norm_label": "busygroup error is swallowed \u2014 group already exists."
+    },
+    {
+      "label": "First stream gets BUSYGROUP, second succeeds.",
+      "file_type": "rationale",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L61",
+      "id": "tests_test_bootstrap_rationale_61",
+      "community": 4,
+      "norm_label": "first stream gets busygroup, second succeeds."
+    },
+    {
+      "label": "test_pel_reclaim_integration.py",
+      "file_type": "code",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L1",
+      "id": "tests_test_pel_reclaim_integration_py",
+      "community": 9,
+      "norm_label": "test_pel_reclaim_integration.py"
+    },
+    {
+      "label": "_skip_without_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L14",
+      "id": "tests_test_pel_reclaim_integration_skip_without_redis",
+      "community": 9,
+      "norm_label": "_skip_without_redis()"
+    },
+    {
+      "label": "test_reclaim_idle_entries()",
+      "file_type": "code",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L18",
+      "id": "tests_test_pel_reclaim_integration_test_reclaim_idle_entries",
+      "community": 9,
+      "norm_label": "test_reclaim_idle_entries()"
+    },
+    {
+      "label": "test_reclaim_empty_pel()",
+      "file_type": "code",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L22",
+      "id": "tests_test_pel_reclaim_integration_test_reclaim_empty_pel",
+      "community": 9,
+      "norm_label": "test_reclaim_empty_pel()"
+    },
+    {
+      "label": "Integration test for PEL reclaim \u2014 requires a live Redis instance.  Run with: py",
+      "file_type": "rationale",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L1",
+      "id": "tests_test_pel_reclaim_integration_rationale_1",
+      "community": 9,
+      "norm_label": "integration test for pel reclaim \u2014 requires a live redis instance.  run with: py"
+    },
+    {
+      "label": "Entries idle past min_idle_ms are reclaimed by XAUTOCLAIM.",
+      "file_type": "rationale",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L19",
+      "id": "tests_test_pel_reclaim_integration_rationale_19",
+      "community": 9,
+      "norm_label": "entries idle past min_idle_ms are reclaimed by xautoclaim."
+    },
+    {
+      "label": "XAUTOCLAIM on an empty PEL returns nothing.",
+      "file_type": "rationale",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L23",
+      "id": "tests_test_pel_reclaim_integration_rationale_23",
+      "community": 9,
+      "norm_label": "xautoclaim on an empty pel returns nothing."
+    },
+    {
+      "label": "test_consumer.py",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L1",
+      "id": "tests_test_consumer_py",
+      "community": 0,
+      "norm_label": "test_consumer.py"
+    },
+    {
+      "label": "mock_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L13",
+      "id": "tests_test_consumer_mock_redis",
+      "community": 0,
+      "norm_label": "mock_redis()"
+    },
+    {
+      "label": "config()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L21",
+      "id": "tests_test_consumer_config",
+      "community": 0,
+      "norm_label": "config()"
+    },
+    {
+      "label": "test_dispatches_entries_to_handler()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L31",
+      "id": "tests_test_consumer_test_dispatches_entries_to_handler",
+      "community": 0,
+      "norm_label": "test_dispatches_entries_to_handler()"
+    },
+    {
+      "label": "test_acks_on_success()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L60",
+      "id": "tests_test_consumer_test_acks_on_success",
+      "community": 0,
+      "norm_label": "test_acks_on_success()"
+    },
+    {
+      "label": "test_no_ack_on_handler_failure()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L81",
+      "id": "tests_test_consumer_test_no_ack_on_handler_failure",
+      "community": 0,
+      "norm_label": "test_no_ack_on_handler_failure()"
+    },
+    {
+      "label": "test_stop_event_halts_loop()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L102",
+      "id": "tests_test_consumer_test_stop_event_halts_loop",
+      "community": 0,
+      "norm_label": "test_stop_event_halts_loop()"
+    },
+    {
+      "label": "test_bootstrap_called()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L111",
+      "id": "tests_test_consumer_test_bootstrap_called",
+      "community": 0,
+      "norm_label": "test_bootstrap_called()"
+    },
+    {
+      "label": "test_xreadgroup_error_continues()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L119",
+      "id": "tests_test_consumer_test_xreadgroup_error_continues",
+      "community": 0,
+      "norm_label": "test_xreadgroup_error_continues()"
+    },
+    {
+      "label": "test_periodic_reclaim()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L143",
+      "id": "tests_test_consumer_test_periodic_reclaim",
+      "community": 0,
+      "norm_label": "test_periodic_reclaim()"
+    },
+    {
+      "label": "test_multiple_streams_dispatched()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L176",
+      "id": "tests_test_consumer_test_multiple_streams_dispatched",
+      "community": 0,
+      "norm_label": "test_multiple_streams_dispatched()"
+    },
+    {
+      "label": "test_none_result_does_not_crash()",
+      "file_type": "code",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L210",
+      "id": "tests_test_consumer_test_none_result_does_not_crash",
+      "community": 0,
+      "norm_label": "test_none_result_does_not_crash()"
+    },
+    {
+      "label": "Tests for StreamConsumer \u2014 handler dispatch, ACK, stop event, periodic reclaim.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L1",
+      "id": "tests_test_consumer_rationale_1",
+      "community": 0,
+      "norm_label": "tests for streamconsumer \u2014 handler dispatch, ack, stop event, periodic reclaim."
+    },
+    {
+      "label": "Handler receives decoded StreamEntry objects.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L34",
+      "id": "tests_test_consumer_rationale_34",
+      "community": 0,
+      "norm_label": "handler receives decoded streamentry objects."
+    },
+    {
+      "label": "Successful handler call triggers XACK.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L61",
+      "id": "tests_test_consumer_rationale_61",
+      "community": 0,
+      "norm_label": "successful handler call triggers xack."
+    },
+    {
+      "label": "Failed handler does NOT trigger XACK \u2014 entry stays in PEL.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L82",
+      "id": "tests_test_consumer_rationale_82",
+      "community": 0,
+      "norm_label": "failed handler does not trigger xack \u2014 entry stays in pel."
+    },
+    {
+      "label": "Calling stop() before consume causes immediate exit.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L103",
+      "id": "tests_test_consumer_rationale_103",
+      "community": 0,
+      "norm_label": "calling stop() before consume causes immediate exit."
+    },
+    {
+      "label": "bootstrap_groups is called at the start of consume.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L112",
+      "id": "tests_test_consumer_rationale_112",
+      "community": 0,
+      "norm_label": "bootstrap_groups is called at the start of consume."
+    },
+    {
+      "label": "XREADGROUP failure doesn't crash the loop \u2014 it logs and retries.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L120",
+      "id": "tests_test_consumer_rationale_120",
+      "community": 0,
+      "norm_label": "xreadgroup failure doesn't crash the loop \u2014 it logs and retries."
+    },
+    {
+      "label": "Reclaim fires when reclaim_interval_s elapses.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L144",
+      "id": "tests_test_consumer_rationale_144",
+      "community": 0,
+      "norm_label": "reclaim fires when reclaim_interval_s elapses."
+    },
+    {
+      "label": "Entries from multiple streams in one XREADGROUP are all dispatched.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L177",
+      "id": "tests_test_consumer_rationale_177",
+      "community": 0,
+      "norm_label": "entries from multiple streams in one xreadgroup are all dispatched."
+    },
+    {
+      "label": "XREADGROUP returning None (timeout) is handled gracefully.",
+      "file_type": "rationale",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L211",
+      "id": "tests_test_consumer_rationale_211",
+      "community": 0,
+      "norm_label": "xreadgroup returning none (timeout) is handled gracefully."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_init_py",
+      "community": 12,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "bootstrap.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_bootstrap_py",
+      "community": 2,
+      "norm_label": "bootstrap.py"
+    },
+    {
+      "label": "bootstrap_groups()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L16",
+      "id": "stream_consumer_bootstrap_bootstrap_groups",
+      "community": 4,
+      "norm_label": "bootstrap_groups()"
+    },
+    {
+      "label": "Idempotent consumer group creation for Redis Streams.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L1",
+      "id": "stream_consumer_bootstrap_rationale_1",
+      "community": 2,
+      "norm_label": "idempotent consumer group creation for redis streams."
+    },
+    {
+      "label": "Create consumer groups for all configured streams.      Issues ``XGROUP CREATE``",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L17",
+      "id": "stream_consumer_bootstrap_rationale_17",
+      "community": 4,
+      "norm_label": "create consumer groups for all configured streams.      issues ``xgroup create``"
+    },
+    {
+      "label": "config.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_config_py",
+      "community": 2,
+      "norm_label": "config.py"
+    },
+    {
+      "label": "ConsumerConfig",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L10",
+      "id": "stream_consumer_config_consumerconfig",
+      "community": 1,
+      "norm_label": "consumerconfig"
+    },
+    {
+      "label": ".__post_init__()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L33",
+      "id": "stream_consumer_config_consumerconfig_post_init",
+      "community": 1,
+      "norm_label": ".__post_init__()"
+    },
+    {
+      "label": "from_env()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L52",
+      "id": "stream_consumer_config_from_env",
+      "community": 2,
+      "norm_label": "from_env()"
+    },
+    {
+      "label": "Consumer configuration \u2014 frozen dataclass with env-based factory.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L1",
+      "id": "stream_consumer_config_rationale_1",
+      "community": 2,
+      "norm_label": "consumer configuration \u2014 frozen dataclass with env-based factory."
+    },
+    {
+      "label": "Configuration for a Redis Streams consumer.      Attributes:         group_name:",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L11",
+      "id": "stream_consumer_config_rationale_11",
+      "community": 1,
+      "norm_label": "configuration for a redis streams consumer.      attributes:         group_name:"
+    },
+    {
+      "label": "Build configuration from environment variables.          Required env vars:",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L53",
+      "id": "stream_consumer_config_rationale_53",
+      "community": 13,
+      "norm_label": "build configuration from environment variables.          required env vars:"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_init_py",
+      "community": 2,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "aethon-stream-consumer: Generic Redis Streams transport infrastructure.      fro",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L1",
+      "id": "stream_consumer_init_rationale_1",
+      "community": 2,
+      "norm_label": "aethon-stream-consumer: generic redis streams transport infrastructure.      fro"
+    },
+    {
+      "label": "reclaim.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_reclaim_py",
+      "community": 2,
+      "norm_label": "reclaim.py"
+    },
+    {
+      "label": "pel_reclaim()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L19",
+      "id": "stream_consumer_reclaim_pel_reclaim",
+      "community": 3,
+      "norm_label": "pel_reclaim()"
+    },
+    {
+      "label": "PEL reclaim via XAUTOCLAIM with per-stream error isolation.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L1",
+      "id": "stream_consumer_reclaim_rationale_1",
+      "community": 2,
+      "norm_label": "pel reclaim via xautoclaim with per-stream error isolation."
+    },
+    {
+      "label": "Reclaim idle entries from the Pending Entries List via XAUTOCLAIM.      Iterates",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L20",
+      "id": "stream_consumer_reclaim_rationale_20",
+      "community": 3,
+      "norm_label": "reclaim idle entries from the pending entries list via xautoclaim.      iterates"
+    },
+    {
+      "label": "types.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_types_py",
+      "community": 2,
+      "norm_label": "types.py"
+    },
+    {
+      "label": "StreamEntry",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L10",
+      "id": "stream_consumer_types_streamentry",
+      "community": 7,
+      "norm_label": "streamentry"
+    },
+    {
+      "label": "EntryHandler",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L25",
+      "id": "stream_consumer_types_entryhandler",
+      "community": 2,
+      "norm_label": "entryhandler"
+    },
+    {
+      "label": "Protocol",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "protocol",
+      "community": 2,
+      "norm_label": "protocol"
+    },
+    {
+      "label": ".__call__()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L32",
+      "id": "stream_consumer_types_entryhandler_call",
+      "community": 2,
+      "norm_label": ".__call__()"
+    },
+    {
+      "label": "Core types for Redis Streams transport.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L1",
+      "id": "stream_consumer_types_rationale_1",
+      "community": 2,
+      "norm_label": "core types for redis streams transport."
+    },
+    {
+      "label": "A single decoded entry from a Redis Stream.      Attributes:         stream: The",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L11",
+      "id": "stream_consumer_types_rationale_11",
+      "community": 7,
+      "norm_label": "a single decoded entry from a redis stream.      attributes:         stream: the"
+    },
+    {
+      "label": "Protocol for async stream entry handlers.      Implementations process a single",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L26",
+      "id": "stream_consumer_types_rationale_26",
+      "community": 2,
+      "norm_label": "protocol for async stream entry handlers.      implementations process a single"
+    },
+    {
+      "label": "consumer.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_consumer_py",
+      "community": 2,
+      "norm_label": "consumer.py"
+    },
+    {
+      "label": "StreamConsumer",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L24",
+      "id": "stream_consumer_consumer_streamconsumer",
+      "community": 0,
+      "norm_label": "streamconsumer"
+    },
+    {
+      "label": ".__init__()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L36",
+      "id": "stream_consumer_consumer_streamconsumer_init",
+      "community": 0,
+      "norm_label": ".__init__()"
+    },
+    {
+      "label": ".stop()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L41",
+      "id": "stream_consumer_consumer_streamconsumer_stop",
+      "community": 0,
+      "norm_label": ".stop()"
+    },
+    {
+      "label": ".consume()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L45",
+      "id": "stream_consumer_consumer_streamconsumer_consume",
+      "community": 7,
+      "norm_label": ".consume()"
+    },
+    {
+      "label": "._dispatch_batch()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L95",
+      "id": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "community": 7,
+      "norm_label": "._dispatch_batch()"
+    },
+    {
+      "label": "._handle_and_ack()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L118",
+      "id": "stream_consumer_consumer_streamconsumer_handle_and_ack",
+      "community": 7,
+      "norm_label": "._handle_and_ack()"
+    },
+    {
+      "label": "StreamConsumer \u2014 XREADGROUP consume loop with ACK lifecycle and periodic PEL rec",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L1",
+      "id": "stream_consumer_consumer_rationale_1",
+      "community": 2,
+      "norm_label": "streamconsumer \u2014 xreadgroup consume loop with ack lifecycle and periodic pel rec"
+    },
+    {
+      "label": "Async Redis Streams consumer with ACK lifecycle and periodic PEL reclaim.      U",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L25",
+      "id": "stream_consumer_consumer_rationale_25",
+      "community": 0,
+      "norm_label": "async redis streams consumer with ack lifecycle and periodic pel reclaim.      u"
+    },
+    {
+      "label": "Signal the consume loop to stop after the current batch.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L42",
+      "id": "stream_consumer_consumer_rationale_42",
+      "community": 0,
+      "norm_label": "signal the consume loop to stop after the current batch."
+    },
+    {
+      "label": "Run the XREADGROUP consume loop.          On each iteration:         1. Read a b",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L46",
+      "id": "stream_consumer_consumer_rationale_46",
+      "community": 7,
+      "norm_label": "run the xreadgroup consume loop.          on each iteration:         1. read a b"
+    },
+    {
+      "label": "Dispatch a batch of XREADGROUP results through the handler.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L100",
+      "id": "stream_consumer_consumer_rationale_100",
+      "community": 7,
+      "norm_label": "dispatch a batch of xreadgroup results through the handler."
+    },
+    {
+      "label": "Call the handler and ACK on success.  On failure, leave in PEL.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L119",
+      "id": "stream_consumer_consumer_rationale_119",
+      "community": 7,
+      "norm_label": "call the handler and ack on success.  on failure, leave in pel."
+    },
+    {
+      "label": "decode.py",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L1",
+      "id": "src_aethon_stream_consumer_decode_py",
+      "community": 2,
+      "norm_label": "decode.py"
+    },
+    {
+      "label": "decode_entry()",
+      "file_type": "code",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L6",
+      "id": "stream_consumer_decode_decode_entry",
+      "community": 6,
+      "norm_label": "decode_entry()"
+    },
+    {
+      "label": "Decode raw Redis stream data from bytes to str.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L1",
+      "id": "stream_consumer_decode_rationale_1",
+      "community": 2,
+      "norm_label": "decode raw redis stream data from bytes to str."
+    },
+    {
+      "label": "Convert a raw Redis stream field-value dict to str keys and values.      Redis r",
+      "file_type": "rationale",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L7",
+      "id": "stream_consumer_decode_rationale_7",
+      "community": 6,
+      "norm_label": "convert a raw redis stream field-value dict to str keys and values.      redis r"
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "changelog_md",
+      "community": 11,
+      "norm_label": "changelog.md"
+    },
+    {
+      "label": "Changelog",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "stream_consumer_changelog_changelog",
+      "community": 11,
+      "norm_label": "changelog"
+    },
+    {
+      "label": "[0.1.0] \u2014 2026-06-15",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
+      "id": "stream_consumer_changelog_0_1_0_2026_06_15",
+      "community": 11,
+      "norm_label": "[0.1.0] \u2014 2026-06-15"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "id": "stream_consumer_changelog_added",
+      "community": 11,
+      "norm_label": "added"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 5,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "aethon-stream-consumer",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "stream_consumer_readme_aethon_stream_consumer",
+      "community": 5,
+      "norm_label": "aethon-stream-consumer"
+    },
+    {
+      "label": "What breaks without this?",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "stream_consumer_readme_what_breaks_without_this",
+      "community": 5,
+      "norm_label": "what breaks without this?"
+    },
+    {
+      "label": "How do I use it?",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "id": "stream_consumer_readme_how_do_i_use_it",
+      "community": 5,
+      "norm_label": "how do i use it?"
+    },
+    {
+      "label": "code:python (from aethon.stream_consumer import StreamConsumer, ConsumerC)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "id": "stream_consumer_readme_codeblock_1",
+      "community": 5,
+      "norm_label": "code:python (from aethon.stream_consumer import streamconsumer, consumerc)"
+    },
+    {
+      "label": "How does it work?",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "id": "stream_consumer_readme_how_does_it_work",
+      "community": 5,
+      "norm_label": "how does it work?"
+    },
+    {
+      "label": "code:mermaid (graph TD)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L32",
+      "id": "stream_consumer_readme_codeblock_2",
+      "community": 5,
+      "norm_label": "code:mermaid (graph td)"
+    },
+    {
+      "label": "Public API",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L43",
+      "id": "stream_consumer_readme_public_api",
+      "community": 5,
+      "norm_label": "public api"
+    },
+    {
+      "label": "Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L55",
+      "id": "stream_consumer_readme_configuration",
+      "community": 5,
+      "norm_label": "configuration"
+    },
+    {
+      "label": "Error handling",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "id": "stream_consumer_readme_error_handling",
+      "community": 5,
+      "norm_label": "error handling"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_conftest_py",
+      "target": "tests_conftest_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_conftest_rationale_1",
+      "target": "tests_conftest_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_conftest_rationale_10",
+      "target": "tests_conftest_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/conftest.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_conftest_config",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_mock_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_test_reclaims_entries",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_test_empty_pel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_test_per_stream_error_isolation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_test_xautoclaim_called_with_correct_args",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_py",
+      "target": "tests_test_reclaim_test_str_entry_ids",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_rationale_1",
+      "target": "tests_test_reclaim_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_config",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_rationale_29",
+      "target": "tests_test_reclaim_test_reclaims_entries",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_test_reclaims_entries",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_test_empty_pel",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_rationale_53",
+      "target": "tests_test_reclaim_test_per_stream_error_isolation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_test_per_stream_error_isolation",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_test_xautoclaim_called_with_correct_args",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_rationale_81",
+      "target": "tests_test_reclaim_test_str_entry_ids",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_reclaim.py",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "tests_test_reclaim_test_str_entry_ids",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_test_decode_py",
+      "target": "tests_test_decode_test_bytes_keys_and_values",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_decode_py",
+      "target": "tests_test_decode_test_str_keys_and_values",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "tests_test_decode_py",
+      "target": "tests_test_decode_test_mixed_bytes_and_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_test_decode_py",
+      "target": "tests_test_decode_test_empty_dict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tests_test_decode_py",
+      "target": "tests_test_decode_test_returns_new_dict",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_decode.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_decode_rationale_1",
+      "target": "tests_test_decode_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_decode.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_test_decode_test_bytes_keys_and_values",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_decode.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_decode_test_str_keys_and_values",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_decode.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_decode_test_mixed_bytes_and_str",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_decode.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "tests_test_decode_test_empty_dict",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_decode.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tests_test_decode_test_returns_new_dict",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_py",
+      "target": "tests_test_roundtrip_skip_without_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_py",
+      "target": "tests_test_roundtrip_test_produce_consume_roundtrip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_py",
+      "target": "tests_test_roundtrip_test_cold_start_bootstrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_rationale_1",
+      "target": "tests_test_roundtrip_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_rationale_19",
+      "target": "tests_test_roundtrip_test_produce_consume_roundtrip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_roundtrip.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tests_test_roundtrip_rationale_23",
+      "target": "tests_test_roundtrip_test_cold_start_bootstrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_test_config_py",
+      "target": "tests_test_config_testconstruction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "tests_test_config_py",
+      "target": "tests_test_config_testvalidation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "tests_test_config_py",
+      "target": "tests_test_config_testfromenv",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_config_rationale_1",
+      "target": "tests_test_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction",
+      "target": "tests_test_config_testconstruction_test_defaults",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction",
+      "target": "tests_test_config_testconstruction_test_custom_values",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction",
+      "target": "tests_test_config_testconstruction_test_frozen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction_test_defaults",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction_test_custom_values",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_test_config_testconstruction_test_frozen",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_empty_group_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_empty_consumer_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_empty_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_negative_block_ms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_zero_count",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_zero_reclaim_interval",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_negative_reclaim_min_idle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation",
+      "target": "tests_test_config_testvalidation_test_zero_reclaim_count",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_empty_group_name",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_empty_consumer_name",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_empty_streams",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_negative_block_ms",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_zero_count",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_zero_reclaim_interval",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_negative_reclaim_min_idle",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_config.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_test_config_testvalidation_test_zero_reclaim_count",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_required_vars",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_optional_overrides",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_missing_group",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_missing_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_missing_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_whitespace_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_config.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "tests_test_config_testfromenv",
+      "target": "tests_test_config_testfromenv_test_empty_streams_after_strip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_mock_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_test_creates_groups_for_all_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_test_busygroup_swallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_test_other_errors_propagate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_py",
+      "target": "tests_test_bootstrap_test_busygroup_on_some_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_rationale_1",
+      "target": "tests_test_bootstrap_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_config",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_test_creates_groups_for_all_streams",
+      "target": "stream_consumer_bootstrap_bootstrap_groups"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_rationale_47",
+      "target": "tests_test_bootstrap_test_busygroup_swallowed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_test_busygroup_swallowed",
+      "target": "stream_consumer_bootstrap_bootstrap_groups"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_test_other_errors_propagate",
+      "target": "stream_consumer_bootstrap_bootstrap_groups"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_rationale_61",
+      "target": "tests_test_bootstrap_test_busygroup_on_some_streams",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_bootstrap.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "tests_test_bootstrap_test_busygroup_on_some_streams",
+      "target": "stream_consumer_bootstrap_bootstrap_groups"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_py",
+      "target": "tests_test_pel_reclaim_integration_skip_without_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_py",
+      "target": "tests_test_pel_reclaim_integration_test_reclaim_idle_entries",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_py",
+      "target": "tests_test_pel_reclaim_integration_test_reclaim_empty_pel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_rationale_1",
+      "target": "tests_test_pel_reclaim_integration_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_rationale_19",
+      "target": "tests_test_pel_reclaim_integration_test_reclaim_idle_entries",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_pel_reclaim_integration.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tests_test_pel_reclaim_integration_rationale_23",
+      "target": "tests_test_pel_reclaim_integration_test_reclaim_empty_pel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_mock_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_dispatches_entries_to_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_acks_on_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_no_ack_on_handler_failure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_stop_event_halts_loop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_bootstrap_called",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_xreadgroup_error_continues",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_periodic_reclaim",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_multiple_streams_dispatched",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "tests_test_consumer_py",
+      "target": "tests_test_consumer_test_none_result_does_not_crash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_1",
+      "target": "tests_test_consumer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_consumer_config",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_34",
+      "target": "tests_test_consumer_test_dispatches_entries_to_handler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_dispatches_entries_to_handler",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_61",
+      "target": "tests_test_consumer_test_acks_on_success",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_acks_on_success",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_82",
+      "target": "tests_test_consumer_test_no_ack_on_handler_failure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_no_ack_on_handler_failure",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_103",
+      "target": "tests_test_consumer_test_stop_event_halts_loop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_stop_event_halts_loop",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_112",
+      "target": "tests_test_consumer_test_bootstrap_called",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_bootstrap_called",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_120",
+      "target": "tests_test_consumer_test_xreadgroup_error_continues",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_xreadgroup_error_continues",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_144",
+      "target": "tests_test_consumer_test_periodic_reclaim",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_periodic_reclaim",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_periodic_reclaim",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_177",
+      "target": "tests_test_consumer_test_multiple_streams_dispatched",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_multiple_streams_dispatched",
+      "target": "stream_consumer_config_consumerconfig"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_multiple_streams_dispatched",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L211",
+      "weight": 1.0,
+      "source": "tests_test_consumer_rationale_211",
+      "target": "tests_test_consumer_test_none_result_does_not_crash",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_consumer.py",
+      "source_location": "L213",
+      "weight": 1.0,
+      "source": "tests_test_consumer_test_none_result_does_not_crash",
+      "target": "stream_consumer_consumer_streamconsumer"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_bootstrap_py",
+      "target": "src_aethon_stream_consumer_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_bootstrap_py",
+      "target": "stream_consumer_bootstrap_bootstrap_groups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_bootstrap_rationale_1",
+      "target": "src_aethon_stream_consumer_bootstrap_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_bootstrap_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "src_aethon_stream_consumer_bootstrap_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/bootstrap.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "stream_consumer_bootstrap_rationale_17",
+      "target": "stream_consumer_bootstrap_bootstrap_groups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_consume",
+      "target": "stream_consumer_bootstrap_bootstrap_groups"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_config_py",
+      "target": "stream_consumer_config_consumerconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_config_py",
+      "target": "stream_consumer_config_from_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_config_rationale_1",
+      "target": "src_aethon_stream_consumer_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_reclaim_py",
+      "target": "src_aethon_stream_consumer_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "src_aethon_stream_consumer_config_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "stream_consumer_config_consumerconfig",
+      "target": "stream_consumer_config_consumerconfig_post_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/config.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "stream_consumer_config_rationale_11",
+      "target": "stream_consumer_config_consumerconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L18",
+      "weight": 0.8,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_config_consumerconfig",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_consumer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_decode_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_reclaim_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_init_py",
+      "target": "src_aethon_stream_consumer_types_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_init_rationale_1",
+      "target": "src_aethon_stream_consumer_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_reclaim_py",
+      "target": "src_aethon_stream_consumer_decode_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_reclaim_py",
+      "target": "src_aethon_stream_consumer_types_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_reclaim_py",
+      "target": "stream_consumer_reclaim_pel_reclaim",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_reclaim_rationale_1",
+      "target": "src_aethon_stream_consumer_reclaim_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "src_aethon_stream_consumer_reclaim_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "stream_consumer_reclaim_rationale_20",
+      "target": "stream_consumer_reclaim_pel_reclaim",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "stream_consumer_reclaim_pel_reclaim",
+      "target": "stream_consumer_types_streamentry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/reclaim.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "stream_consumer_reclaim_pel_reclaim",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_consume",
+      "target": "stream_consumer_reclaim_pel_reclaim"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_types_py",
+      "target": "stream_consumer_types_streamentry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_types_py",
+      "target": "stream_consumer_types_entryhandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_types_rationale_1",
+      "target": "src_aethon_stream_consumer_types_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "src_aethon_stream_consumer_types_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "stream_consumer_types_rationale_11",
+      "target": "stream_consumer_types_streamentry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L13",
+      "weight": 0.8,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_types_streamentry",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "target": "stream_consumer_types_streamentry"
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "stream_consumer_types_entryhandler",
+      "target": "protocol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "stream_consumer_types_entryhandler",
+      "target": "stream_consumer_types_entryhandler_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/types.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "stream_consumer_types_rationale_26",
+      "target": "stream_consumer_types_entryhandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "uses",
+      "confidence": "INFERRED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L19",
+      "weight": 0.8,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_types_entryhandler",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "src_aethon_stream_consumer_decode_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_consumer_py",
+      "target": "stream_consumer_consumer_streamconsumer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_1",
+      "target": "src_aethon_stream_consumer_consumer_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_consumer_streamconsumer_init",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_consumer_streamconsumer_stop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_consumer_streamconsumer_consume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer",
+      "target": "stream_consumer_consumer_streamconsumer_handle_and_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_25",
+      "target": "stream_consumer_consumer_streamconsumer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_42",
+      "target": "stream_consumer_consumer_streamconsumer_stop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_consume",
+      "target": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_consume",
+      "target": "stream_consumer_consumer_streamconsumer_handle_and_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_46",
+      "target": "stream_consumer_consumer_streamconsumer_consume",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "target": "stream_consumer_consumer_streamconsumer_handle_and_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_100",
+      "target": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_streamconsumer_dispatch_batch",
+      "target": "stream_consumer_decode_decode_entry"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/consumer.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "stream_consumer_consumer_rationale_119",
+      "target": "stream_consumer_consumer_streamconsumer_handle_and_ack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_aethon_stream_consumer_decode_py",
+      "target": "stream_consumer_decode_decode_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "stream_consumer_decode_rationale_1",
+      "target": "src_aethon_stream_consumer_decode_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/stream_consumer/decode.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "stream_consumer_decode_rationale_7",
+      "target": "stream_consumer_decode_decode_entry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "changelog_md",
+      "target": "stream_consumer_changelog_changelog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "stream_consumer_changelog_changelog",
+      "target": "stream_consumer_changelog_0_1_0_2026_06_15",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "stream_consumer_changelog_0_1_0_2026_06_15",
+      "target": "stream_consumer_changelog_added",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "stream_consumer_readme_aethon_stream_consumer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_what_breaks_without_this",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_how_do_i_use_it",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_how_does_it_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_public_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_configuration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_aethon_stream_consumer",
+      "target": "stream_consumer_readme_error_handling",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_how_do_i_use_it",
+      "target": "stream_consumer_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "stream_consumer_readme_how_does_it_work",
+      "target": "stream_consumer_readme_codeblock_2",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "dd7893f9b6d779046861d7cf3ce62a210d0765f3"
+}
