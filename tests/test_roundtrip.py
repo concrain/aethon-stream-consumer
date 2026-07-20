@@ -1,23 +1,14 @@
-"""Integration test — requires a live Redis instance.
+"""TOMBSTONE (2026-07-20) — the 2 tests that lived here could never fail.
 
-Run with: pytest tests/test_roundtrip.py -m integration
+They had an unconditionally-skipping fixture and EMPTY bodies (docstring only):
+green-badge theater, worse than no tests (testing visiondoc Guiding Principle 6:
+"a test that doesn't work is a blind spot").
+
+Real XADD -> XREADGROUP -> ACK roundtrip tests belong to the real-infra L2 layer
+(system-wide-testing-strategy-visiondoc v5, NEW item #10): connect via
+os.environ["REDIS_URL"] from env-topology (source brain/claude/env.sh), no
+silent defaults, and skip-all counts as FAILURE at L2.
+
+This file may be deleted outright — kept only because the session that removed
+the fake tests could not delete files. Delete me: rm tests/test_roundtrip.py
 """
-
-from __future__ import annotations
-
-import pytest
-
-pytestmark = pytest.mark.integration
-
-
-@pytest.fixture
-def _skip_without_redis() -> None:
-    pytest.skip("Integration test — requires live Redis")
-
-
-async def test_produce_consume_roundtrip(_skip_without_redis: None) -> None:
-    """XADD → XREADGROUP → ACK roundtrip with a real Redis instance."""
-
-
-async def test_cold_start_bootstrap(_skip_without_redis: None) -> None:
-    """Consumer group creation on a fresh stream."""
