@@ -1,3 +1,11 @@
+---
+module: infra/sidecar/stream-consumer
+type: library
+owner: god-node
+depends: [infra/sidecar/redis, infra/sidecar/idempotent-consumer]
+consumers: [infra/sidecar/chassis]
+---
+
 # aethon-stream-consumer
 
 Generic Redis Streams transport infrastructure.
