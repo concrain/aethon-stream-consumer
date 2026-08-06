@@ -4,6 +4,7 @@ type: library
 owner: god-node
 depends: [infra/sidecar/redis, infra/sidecar/idempotent-consumer]
 consumers: [infra/sidecar/chassis]
+last-verified: 2026-08-06
 ---
 
 # aethon-stream-consumer
@@ -27,11 +28,19 @@ config = ConsumerConfig(
     consumer_name="worker-1",
     streams=["stream:events"],
 )
+# Or load from environment variables:
+# config = ConsumerConfig.from_env()
 
 async def handle(entry):
     print(entry.stream, entry.entry_id, entry.data)
 
 consumer = StreamConsumer(redis_client, config)
+
+# consume() runs until stop() is called.
+# In production, wire stop() to a signal handler:
+import signal
+signal.signal(signal.SIGTERM, lambda *_: consumer.stop())
+
 await consumer.consume(handle)
 ```
 
@@ -80,4 +89,5 @@ graph TD
 | `BUSYGROUP` on group create | Swallowed — group already exists (idempotent) |
 | Handler raises exception | Entry is NOT acknowledged — remains in PEL for reclaim |
 | XAUTOCLAIM fails on one stream | Logged and skipped — other streams still reclaimed |
-| Redis connection lost | Exception propagates to caller (no internal retry) |
+| XREADGROUP failure | Logged, 1s back-off, loop continues (internal retry) |
+| Bootstrap failure (non-BUSYGROUP) | Exception propagates to caller |
