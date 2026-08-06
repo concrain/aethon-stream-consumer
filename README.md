@@ -2,7 +2,7 @@
 module: infra/sidecar/stream-consumer
 type: library
 owner: god-node
-depends: [infra/sidecar/redis, infra/sidecar/idempotent-consumer]
+depends: []
 consumers: [infra/sidecar/chassis]
 last-verified: 2026-08-06
 ---
@@ -18,30 +18,63 @@ XREADGROUP loops, ACK lifecycle, and PEL reclaim from scratch. Without this
 package, every consumer duplicates the same transport boilerplate — violating
 SSOT (CLAUDE.global.md section 22).
 
-## How do I use it?
+## Install
+
+Add to `pyproject.toml`:
+
+```toml
+dependencies = [
+    "aethon-stream-consumer",
+]
+```
+
+And to `pixi.toml`:
+
+```toml
+[pypi-dependencies]
+aethon-stream-consumer = { path = "../stream-consumer", editable = true }
+```
+
+## Usage
 
 ```python
-from aethon.stream_consumer import StreamConsumer, ConsumerConfig
+import asyncio
+import signal
 
-config = ConsumerConfig(
-    group_name="my-group",
-    consumer_name="worker-1",
-    streams=["stream:events"],
+from redis.asyncio import Redis
+
+from aethon.stream_consumer import (
+    ConsumerConfig,
+    StreamConsumer,
+    StreamEntry,
 )
-# Or load from environment variables:
-# config = ConsumerConfig.from_env()
 
-async def handle(entry):
+
+async def handle(entry: StreamEntry) -> None:
+    """Process a single stream entry. Raise to leave in PEL for reclaim."""
     print(entry.stream, entry.entry_id, entry.data)
 
-consumer = StreamConsumer(redis_client, config)
 
-# consume() runs until stop() is called.
-# In production, wire stop() to a signal handler:
-import signal
-signal.signal(signal.SIGTERM, lambda *_: consumer.stop())
+async def main() -> None:
+    redis = Redis()
+    config = ConsumerConfig(
+        group_name="my-group",
+        consumer_name="worker-1",
+        streams=["stream:events"],
+    )
+    # Or load from environment variables:
+    # config = ConsumerConfig.from_env()
 
-await consumer.consume(handle)
+    consumer = StreamConsumer(redis, config)
+
+    # Wire graceful shutdown to SIGTERM.
+    signal.signal(signal.SIGTERM, lambda *_: consumer.stop())
+
+    # consume() blocks until stop() is called.
+    await consumer.consume(handle)
+
+
+asyncio.run(main())
 ```
 
 ## How does it work?
@@ -91,3 +124,16 @@ graph TD
 | XAUTOCLAIM fails on one stream | Logged and skipped — other streams still reclaimed |
 | XREADGROUP failure | Logged, 1s back-off, loop continues (internal retry) |
 | Bootstrap failure (non-BUSYGROUP) | Exception propagates to caller |
+
+## Dependencies
+
+| Package | Pin | Notes |
+|---------|-----|-------|
+| `redis` | `>=7.0,<8` | Async Redis client (`redis.asyncio.Redis`) |
+
+No sidecar package dependencies. Python 3.13 only (`==3.13.*`).
+
+## References
+
+- SSOT (section 22) — justification for extracting shared transport
+- `infra/sidecar/chassis/` — re-exports all public symbols for convenience import
