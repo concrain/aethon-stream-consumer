@@ -137,3 +137,6 @@ No sidecar package dependencies. Python 3.13 only (`==3.13.*`).
 
 - SSOT (section 22) — justification for extracting shared transport
 - `infra/sidecar/chassis/` — re-exports all public symbols for convenience import
+
+
+Last verified: 2026-08-08
