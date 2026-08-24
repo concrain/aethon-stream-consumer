@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/chassis]
 related: [brain:rule:idempotent-consumption, brain:arch:distributed-patterns]
-last-verified: 2026-08-06
+last-verified: 2026-08-24T06:25:19Z
 ---
 
 # aethon-stream-consumer
@@ -140,4 +140,4 @@ No sidecar package dependencies. Python 3.13 only (`==3.13.*`).
 - `infra/sidecar/chassis/` — re-exports all public symbols for convenience import
 
 
-Last verified: 2026-08-08
+Last verified: 2026-08-24
