@@ -147,7 +147,7 @@ async def test_periodic_reclaim(mock_redis: AsyncMock) -> None:
         consumer_name="test-consumer",
         streams=["stream:a"],
         block_ms=100,
-        reclaim_interval_s=0.0001,  # Trigger immediately.
+        reclaim_interval_s=0.0,
         reclaim_min_idle_ms=60000,
         reclaim_count=100,
     )
