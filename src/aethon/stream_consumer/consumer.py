@@ -7,6 +7,10 @@ import logging
 import time
 from typing import TYPE_CHECKING
 
+from opentelemetry import trace
+from opentelemetry.propagate import extract
+from opentelemetry.trace import SpanKind
+
 from .bootstrap import bootstrap_groups
 from .decode import decode_entry
 from .reclaim import pel_reclaim
@@ -19,6 +23,7 @@ if TYPE_CHECKING:
     from .types import EntryHandler
 
 logger = logging.getLogger(__name__)
+_tracer = trace.get_tracer("aethon.stream_consumer")
 
 
 class StreamConsumer:
@@ -118,7 +123,13 @@ class StreamConsumer:
     async def _handle_and_ack(self, entry: StreamEntry, handler: EntryHandler) -> None:
         """Call the handler and ACK on success.  On failure, leave in PEL."""
         try:
-            await handler(entry)
+            with _tracer.start_as_current_span(
+                f"{entry.stream} {entry.data.get('event_type', 'entry')}",
+                context=extract(entry.data),
+                kind=SpanKind.CONSUMER,
+                attributes={"messaging.system": "redis", "messaging.destination": entry.stream, "messaging.message_id": entry.entry_id, "consumer.group": self._config.group_name},
+            ):
+                await handler(entry)
             await self._redis.xack(entry.stream, self._config.group_name, entry.entry_id)
         except Exception:
             logger.exception(
