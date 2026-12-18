@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from unittest.mock import AsyncMock, patch
 
+import asyncio
 import pytest
 
 from aethon.stream_consumer import ConsumerConfig, StreamConsumer, StreamEntry
@@ -147,7 +148,7 @@ async def test_periodic_reclaim(mock_redis: AsyncMock) -> None:
         consumer_name="test-consumer",
         streams=["stream:a"],
         block_ms=100,
-        reclaim_interval_s=0.0,
+        reclaim_interval_s=0.001,
         reclaim_min_idle_ms=60000,
         reclaim_count=100,
     )
@@ -159,6 +160,7 @@ async def test_periodic_reclaim(mock_redis: AsyncMock) -> None:
     async def xreadgroup_side_effect(**kwargs: object) -> object:
         nonlocal call_count
         call_count += 1
+        await asyncio.sleep(0.002)
         if call_count >= 2:
             consumer.stop()
         return None
