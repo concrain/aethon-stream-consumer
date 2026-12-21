@@ -9,6 +9,8 @@ python = "3.13.*"
 [pypi-dependencies]
 aethon-stream-consumer = { path = ".", editable = true }
 redis = "==7.4.0"
+build = "==1.5.0"
+twine = "==6.2.0"
 
 [tasks]
 test = "pytest tests/ -v --cov=aethon.stream_consumer --cov-report=term-missing --cov-report=json --cov-fail-under=90"
