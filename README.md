@@ -141,3 +141,7 @@ No sidecar package dependencies. Python 3.13 only (`==3.13.*`).
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).
