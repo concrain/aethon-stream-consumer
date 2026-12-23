@@ -1,147 +1,105 @@
----
-module: infra/sidecar/stream-consumer
-type: library
-owner: god-node
-depends: []
-consumers: [infra/sidecar/chassis]
-related: [rules:rule:idempotent-consumption, knowledge:arch:distributed-patterns]
-last-verified: 2026-12-21T12:12:09Z
----
-
 # aethon-stream-consumer
 
-Generic Redis Streams transport infrastructure.
+A stateless Redis Streams consumer: consumer-group bootstrap, the `XREADGROUP` loop, ACK on success, and periodic `XAUTOCLAIM` of entries a dead consumer left pending. You write the handler; it handles the transport. Async.
 
-## What breaks without this?
+![Python 3.13](https://img.shields.io/badge/python-3.13-blue) ![pixi](https://img.shields.io/badge/built%20with-pixi-yellow) ![MIT](https://img.shields.io/badge/license-MIT-green)
 
-Any service that consumes Redis Streams must implement consumer group management,
-XREADGROUP loops, ACK lifecycle, and PEL reclaim from scratch. Without this
-package, every consumer duplicates the same transport boilerplate — violating
-SSOT (CLAUDE.global.md section 22).
+## What this solves
+
+Consuming a Redis Stream correctly is about 150 lines nobody wants to write twice: create the group but tolerate `BUSYGROUP`, block on `XREADGROUP`, ACK only after the handler succeeds, and sweep the pending-entries list so a crashed replica's messages get picked up by a live one. Every service that skips one of those steps loses messages eventually. This package is those 150 lines, once.
 
 ## Install
 
-This package is part of the aethon sidecar family. Clone it beside the other packages with the one-command bootstrap in the [aethon-chassis README](https://github.com/concrain/aethon-chassis#workspace-layout), then add it to your `pixi.toml` as a path dependency:
-
 ```toml
+# pixi.toml
 [pypi-dependencies]
 aethon-stream-consumer = { path = "../stream-consumer", editable = true }
 ```
 
-Or take it through the chassis, which re-exports every sidecar from one install:
+Part of the [aethon sidecar family](https://github.com/concrain/aethon-chassis); the chassis README has a one-command bootstrap that clones every package into the expected layout. Depends on `redis>=7` (`redis.asyncio`).
 
-```toml
-[pypi-dependencies]
-aethon-chassis = { path = "../chassis", editable = true }
-```
-
-Source: https://github.com/concrain/aethon-stream-consumer
-
-## Usage
+## Quick start
 
 ```python
-import asyncio
-import signal
-
+import asyncio, signal
 from redis.asyncio import Redis
-
-from aethon.stream_consumer import (
-    ConsumerConfig,
-    StreamConsumer,
-    StreamEntry,
-)
-
+from aethon.stream_consumer import ConsumerConfig, StreamConsumer, StreamEntry
 
 async def handle(entry: StreamEntry) -> None:
-    """Process a single stream entry. Raise to leave in PEL for reclaim."""
-    print(entry.stream, entry.entry_id, entry.data)
-
+    print(entry.stream, entry.entry_id, entry.data)   # raise to leave it pending
 
 async def main() -> None:
-    redis = Redis()
-    config = ConsumerConfig(
-        group_name="my-group",
-        consumer_name="worker-1",
-        streams=["stream:events"],
+    consumer = StreamConsumer(
+        Redis(),
+        ConsumerConfig(group_name="billing", consumer_name="worker-1", streams=["orders"]),
+        # or ConsumerConfig.from_env()
     )
-    # Or load from environment variables:
-    # config = ConsumerConfig.from_env()
-
-    consumer = StreamConsumer(redis, config)
-
-    # Wire graceful shutdown to SIGTERM.
     signal.signal(signal.SIGTERM, lambda *_: consumer.stop())
-
-    # consume() blocks until stop() is called.
-    await consumer.consume(handle)
-
+    await consumer.consume(handle)       # returns when stop() is called
 
 asyncio.run(main())
 ```
 
-## How does it work?
+## How it works
 
 ```mermaid
-graph TD
-    A[Caller] -->|consume handler| B[StreamConsumer]
-    B -->|XREADGROUP| C[Redis Streams]
-    B -->|ACK on success| C
-    B -->|periodic| D[pel_reclaim]
-    D -->|XAUTOCLAIM| C
-    B -->|on startup| E[bootstrap_groups]
-    E -->|XGROUP CREATE| C
+flowchart TD
+    start["consume(handler)"] --> boot["bootstrap_groups · XGROUP CREATE (BUSYGROUP ignored)"]
+    boot --> read["XREADGROUP · block_ms, count"]
+    read --> h["handler(entry)"]
+    h -- ok --> ack[XACK] --> read
+    h -- raises --> pend[left in PEL] --> read
+    read -. every reclaim_interval_s .-> claim["pel_reclaim · XAUTOCLAIM idle > min_idle_ms"]
+    claim --> read
 ```
 
-## Public API
-
-| Symbol | Type | Description |
-|--------|------|-------------|
-| `StreamConsumer` | class | XREADGROUP consume loop with ACK and periodic reclaim |
-| `ConsumerConfig` | dataclass | Consumer group configuration (group, consumer, streams, tuning) |
-| `StreamEntry` | dataclass | Frozen entry: stream name, entry ID, decoded data dict |
-| `EntryHandler` | Protocol | `async def __call__(entry: StreamEntry) -> None` |
-| `bootstrap_groups` | function | Idempotent consumer group creation (handles BUSYGROUP) |
-| `pel_reclaim` | function | XAUTOCLAIM with per-stream error isolation |
-| `decode_entry` | function | Bytes-to-str conversion for raw Redis data |
+An entry is acknowledged only after the handler returns. If the handler raises, or the process dies mid-handler, the entry stays in the pending list and is reclaimed by whichever consumer sweeps next. Your handler should therefore be idempotent; pair it with [aethon-idempotent-consumer](https://github.com/concrain/aethon-idempotent-consumer) if it is not.
 
 ## Configuration
 
-| Env var | Default | Description |
-|---------|---------|-------------|
-| `STREAM_CONSUMER_GROUP` | _(required)_ | Consumer group name |
-| `STREAM_CONSUMER_NAME` | _(required)_ | Consumer name within the group |
-| `STREAM_CONSUMER_STREAMS` | _(required)_ | Comma-separated stream keys |
-| `STREAM_CONSUMER_BLOCK_MS` | `5000` | XREADGROUP block timeout (ms) |
-| `STREAM_CONSUMER_COUNT` | `10` | Max entries per XREADGROUP call |
-| `STREAM_CONSUMER_RECLAIM_INTERVAL_S` | `30.0` | Seconds between PEL reclaim sweeps |
-| `STREAM_CONSUMER_RECLAIM_MIN_IDLE_MS` | `60000` | Min idle time before reclaiming (ms) |
-| `STREAM_CONSUMER_RECLAIM_COUNT` | `100` | Max entries per XAUTOCLAIM call |
+`ConsumerConfig` fields, with the environment variable `from_env()` reads:
 
-## Error handling
+| Field | Env var | Default |
+|---|---|---|
+| `group_name` | `STREAM_CONSUMER_GROUP` | required |
+| `consumer_name` | `STREAM_CONSUMER_NAME` | required |
+| `streams` | `STREAM_CONSUMER_STREAMS` (comma-separated) | required |
+| `block_ms` | `STREAM_CONSUMER_BLOCK_MS` | `5000` |
+| `count` | `STREAM_CONSUMER_COUNT` | `10` |
+| `reclaim_interval_s` | `STREAM_CONSUMER_RECLAIM_INTERVAL_S` | `30.0` |
+| `reclaim_min_idle_ms` | `STREAM_CONSUMER_RECLAIM_MIN_IDLE_MS` | `60000` |
+| `reclaim_count` | `STREAM_CONSUMER_RECLAIM_COUNT` | `100` |
 
-| Error | Behaviour |
-|-------|-----------|
-| `BUSYGROUP` on group create | Swallowed — group already exists (idempotent) |
-| Handler raises exception | Entry is NOT acknowledged — remains in PEL for reclaim |
-| XAUTOCLAIM fails on one stream | Logged and skipped — other streams still reclaimed |
-| XREADGROUP failure | Logged, 1s back-off, loop continues (internal retry) |
-| Bootstrap failure (non-BUSYGROUP) | Exception propagates to caller |
+## API
 
-## Dependencies
+| Symbol | Kind | Notes |
+|---|---|---|
+| `StreamConsumer(redis, config)` | class | `consume(handler)`, `stop()` |
+| `ConsumerConfig` | dataclass | fields above; `from_env()` |
+| `StreamEntry` | frozen dataclass | `stream`, `entry_id`, `data: dict[str, str]` |
+| `EntryHandler` | Protocol | `async (entry: StreamEntry) -> None` |
+| `bootstrap_groups(redis, config)` | function | idempotent group creation |
+| `pel_reclaim(redis, config)` | function | one `XAUTOCLAIM` sweep, errors isolated per stream |
+| `decode_entry(raw)` | function | bytes → str for a raw entry |
 
-| Package | Pin | Notes |
-|---------|-----|-------|
-| `redis` | `>=7.0,<8` | Async Redis client (`redis.asyncio.Redis`) |
+## Failure behaviour
 
-No sidecar package dependencies. Python 3.13 only (`==3.13.*`).
+| Situation | Behaviour |
+|---|---|
+| group already exists | ignored |
+| handler raises | not ACKed; reclaimed later |
+| `XAUTOCLAIM` fails on one stream | logged; other streams still swept |
+| `XREADGROUP` fails | logged, 1 s back-off, loop continues |
+| bootstrap fails for another reason | exception propagates |
 
-## References
+## Development
 
-- SSOT (section 22) — justification for extracting shared transport
-- `infra/sidecar/chassis/` — re-exports all public symbols for convenience import
-
-
-Last verified: 2026-08-24
+```bash
+pixi install
+pixi run test        # pytest, coverage gate
+pixi run lint        # ruff
+pixi run typecheck   # pyright
+```
 
 ## License
 
